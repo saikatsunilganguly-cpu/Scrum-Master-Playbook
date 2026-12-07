@@ -62,6 +62,16 @@ The numbers are a ratio, not a stopwatch. The principle: **people first, work se
 
 **Rule:** leave with at least **one commitment from you**. Then deliver it before the next 1:1.
 
+## A real example (anonymised)
+
+During a restructuring, a developer on my team was moved into a new pod. He was getting used to new people and new ways of working. At the same time, his family was going through critical surgeries at home.
+
+None of that showed up on the board. In stand-ups he gave normal updates.
+
+In our one-to-one, the **first 5** is where it came out. The **3** on work stayed at three minutes: he knew what he was doing and didn't need more. What he needed was the **final 5**: someone to tell him things would be OK, and that we were there to support him in any way possible.
+
+That's the point of the framework. A status meeting would have checked his tickets and missed the person.
+
 ## What it creates
 
 | After 1 month | After 3 months | After 6 months |
@@ -92,7 +102,8 @@ The numbers are a ratio, not a stopwatch. The principle: **people first, work se
 **30 seconds:**
 > "Scrum gives teams 3-5-3: three accountabilities, five events, three artifacts. I balance that with my own 5-3-5 for one-to-ones: five minutes on the person, three on the work, five on how I can help them. The work already has every other meeting. The one-to-one is where trust gets built, and trust is what makes retros honest and problems surface early."
 
-**Evidence to pair with it:** a specific story where something surfaced in the "first 5" or "final 5" that would never have appeared in a stand-up, and what changed because of it.
+**The story that goes with it:**
+> "During a restructuring, one of my developers was settling into a new pod while his family was going through critical surgeries at home. None of that was on the board. It came out in the first five minutes of our one-to-one. He didn't need more than three minutes on work. What he needed was the last five: someone to tell him things would be OK and that we'd support him any way we could. That's why I protect the person part of the one-to-one."
 
 ## Template
 
