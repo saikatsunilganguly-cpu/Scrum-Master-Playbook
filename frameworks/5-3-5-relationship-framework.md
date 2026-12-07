@@ -92,8 +92,6 @@ The numbers are a ratio, not a stopwatch. The principle: **people first, work se
 **30 seconds:**
 > "Scrum gives teams 3-5-3: three accountabilities, five events, three artifacts. I balance that with my own 5-3-5 for one-to-ones: five minutes on the person, three on the work, five on how I can help them. The work already has every other meeting. The one-to-one is where trust gets built, and trust is what makes retros honest and problems surface early."
 
-**Evidence to pair with it:** a specific story where something surfaced in the "first 5" or "final 5" that would never have appeared in a stand-up, and what changed because of it.
-
 ## Template
 
 See [templates/5-3-5-one-to-one.md](../templates/5-3-5-one-to-one.md).
