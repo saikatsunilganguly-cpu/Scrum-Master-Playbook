@@ -19,6 +19,18 @@ Scrum's **3-5-3** (3 accountabilities, 5 events, 3 artifacts) defines how the wo
 
 5-3-5 deliberately inverts the ratio. **Work gets the smallest share of the time**, because the work has every other meeting.
 
+## Why the numbers (and the fair objections)
+
+The numbers are a ratio, not a stopwatch. The principle: **people first, work second and smallest, help last.**
+
+| Objection | Answer |
+|---|---|
+| **"5-3-5 vs 3-5-3 is just wordplay."** | Yes, the name is a deliberate nod. Scrum's 3-5-3 counts roles, events and artifacts; 5-3-5 counts minutes. The point isn't the maths: Scrum gives you the structure of the work, and 5-3-5 protects the relationships that make the structure work. |
+| **"Only 3 minutes on the work?"** | The work already gets hours every week in stand-ups, planning, refinement and reviews, and the board shows status. The 1:1 is the one meeting that exists for the person. If something serious comes up, book a separate working session. |
+| **"Isn't the help part about work anyway?"** | Often, yes. The difference is who it serves. The 3 is about what the *work* needs. The final 5 is about what the *person* needs from me to do it, and it ends with a commitment from me. |
+| **"Fixed minutes are rigid."** | They're a default, not a rule. If someone is having a hard week, the first 5 becomes 15. What doesn't change is the order. |
+| **"You also use 5-3-5 at team level."** | Same principle at a different scale. At team level: the people doing the work first, then leadership and alignment, then stakeholders and customers. Start with people, keep the process part small, end by serving outward. |
+
 ## The three parts
 
 ### First 5: The Person
@@ -73,6 +85,9 @@ Scrum's **3-5-3** (3 accountabilities, 5 events, 3 artifacts) defines how the wo
 - **Leaders I coach:** the same rhythm models servant leadership for managers who've only seen status meetings.
 
 ## How I describe it in an interview
+
+**One line:**
+> "Scrum gives me the structure of the work. 5-3-5 makes sure I never forget the people doing it. Every one-to-one starts with them, touches the work briefly, and ends with me doing something for them."
 
 **30 seconds:**
 > "Scrum gives teams 3-5-3: three accountabilities, five events, three artifacts. I balance that with my own 5-3-5 for one-to-ones: five minutes on the person, three on the work, five on how I can help them. The work already has every other meeting. The one-to-one is where trust gets built, and trust is what makes retros honest and problems surface early."
