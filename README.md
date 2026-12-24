@@ -2,7 +2,7 @@
 
 > How I build teams that deliver: people first, then process, then outcomes for stakeholders.
 
-**Saikat Ganguly** · PMP · PMI-ACP · CSP-SM · SAFe RTE · Agile delivery across banking, retirement & wealth, and eCommerce.
+**Saikat Ganguly** · PMP · PMI-ACP · CSP-SM · A-CSM · SAFe RTE · Nebius AI Leader · Agile delivery across banking, retirement & wealth, and eCommerce.
 
 ---
 
@@ -68,3 +68,7 @@ flowchart LR
 ```
 
 Related: [AI-for-Scrum-Masters](https://github.com/saikatsunilganguly-cpu/AI-for-Scrum-Masters)
+
+## Licence
+
+Content is shared under [CC BY 4.0](LICENSE). Use it, adapt it, credit it.
